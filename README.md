@@ -1,16 +1,86 @@
-# 💫 About Me:
-Hi, I’m Gagan Giri, a Salesforce developer who builds Agentforce agents, Lightning Web Components and integrations for enterprise clients.<br><br>For 2.5+ years at Salesforce, Inc., I’ve delivered custom Customer 360 solutions for many clients.<br><br>I hold an M.S. in Computer Science from the University of Illinois Chicago. Beyond Salesforce, I’ve built projects in software development and machine learning
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Gagan Giri">
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/gagangiri/"><img src="./assets/links/linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://medium.com/@gagangiri"><img src="./assets/links/medium.svg" height="40" alt="Medium"></a>
+  <a href="mailto:gagangiri007@gmail.com"><img src="./assets/links/email.svg" height="40" alt="Email"></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gagangiri)
+<p align="center">
+  <img src="./assets/stats.svg" width="100%" alt="2.5+ years at Salesforce, 9 certifications, M.S. in Computer Science from UIC">
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=azure-devops&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=plastic&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=plastic&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=plastic&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=plastic&logo=adobeindesign&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=gagangiri05&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=gagangiri05&theme=dark&hide_border=false)<br/>
+## Featured projects
 
+<p align="center">
+  <a href="https://github.com/gagangiri05/PlantDiseaseDetectionCNN"><img src="./assets/projects/plant-disease.svg" width="410" alt="Plant Disease Detection: CNN that identifies 15 pepper, potato and tomato leaf conditions from a photo. 92% validation accuracy."></a>
+  <a href="https://github.com/gagangiri05/SearchEngineUICDomain"><img src="./assets/projects/search-engine.svg" width="410" alt="UIC Search Engine: Crawls uic.edu, then ranks pages with TF-IDF and cosine similarity. 6,000 pages crawled."></a>
+  <a href="https://github.com/gagangiri05/SMSSpamDetector"><img src="./assets/projects/sms-spam.svg" width="410" alt="SMS Spam Detector: Naive Bayes-style classifier written in pure Python, with no dependencies. 97.3% held-out accuracy."></a>
+  <a href="https://github.com/gagangiri05/AdClickPrediction"><img src="./assets/projects/ad-click.svg" width="410" alt="Ad Click Prediction: Random forest and logistic regression compared on a synthetic ad dataset. 96% held-out accuracy."></a>
+</p>
 
+More: [10K race results analysis](https://github.com/gagangiri05/Webscraping) · [Tweet sentiment analysis](https://github.com/gagangiri05/SentimentAnalysisOfTweetData) · [Tesla dashboard UI](https://github.com/Grishmant/TeslaDashboardUI) (team project)
 
+## Tech stack
 
+**Salesforce**
+
+<p>
+  <img src="./assets/stack/salesforce.svg" height="34" alt="Salesforce">
+  <img src="./assets/stack/apex.svg" height="34" alt="Apex">
+  <img src="./assets/stack/lwc.svg" height="34" alt="LWC">
+  <img src="./assets/stack/soql.svg" height="34" alt="SOQL">
+  <img src="./assets/stack/agentforce.svg" height="34" alt="Agentforce">
+  <img src="./assets/stack/data-cloud.svg" height="34" alt="Data Cloud">
+</p>
+
+**Software**
+
+<p>
+  <img src="./assets/stack/python.svg" height="34" alt="Python">
+  <img src="./assets/stack/java.svg" height="34" alt="Java">
+  <img src="./assets/stack/javascript.svg" height="34" alt="JavaScript">
+  <img src="./assets/stack/react.svg" height="34" alt="React">
+  <img src="./assets/stack/node.svg" height="34" alt="Node.js">
+  <img src="./assets/stack/django.svg" height="34" alt="Django">
+  <img src="./assets/stack/spring-boot.svg" height="34" alt="Spring Boot">
+</p>
+
+**Data and ML**
+
+<p>
+  <img src="./assets/stack/tensorflow.svg" height="34" alt="TensorFlow">
+  <img src="./assets/stack/scikit-learn.svg" height="34" alt="scikit-learn">
+  <img src="./assets/stack/pandas.svg" height="34" alt="pandas">
+  <img src="./assets/stack/mysql.svg" height="34" alt="MySQL">
+  <img src="./assets/stack/mongodb.svg" height="34" alt="MongoDB">
+  <img src="./assets/stack/postgresql.svg" height="34" alt="PostgreSQL">
+</p>
+
+**Cloud and DevOps**
+
+<p>
+  <img src="./assets/stack/aws.svg" height="34" alt="AWS">
+  <img src="./assets/stack/docker.svg" height="34" alt="Docker">
+  <img src="./assets/stack/kubernetes.svg" height="34" alt="Kubernetes">
+  <img src="./assets/stack/jenkins.svg" height="34" alt="Jenkins">
+</p>
+
+## Certifications
+
+**Salesforce**
+
+- Platform Developer I, Platform App Builder
+- AI Specialist, AI Associate
+- Data Cloud Consultant, Sales Cloud Consultant
+- Administrator, Advanced Administrator
+
+**AWS**
+
+- Certified Cloud Practitioner
+
+## Say hello
+
+The quickest ways to reach me are [LinkedIn](https://www.linkedin.com/in/gagangiri/) and [email](mailto:gagangiri007@gmail.com).
