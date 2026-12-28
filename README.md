@@ -72,15 +72,13 @@ More: [10K race results analysis](https://github.com/gagangiri05/Webscraping) ·
 
 **Salesforce**
 
-- Platform Developer I, Platform App Builder
-- AI Specialist, AI Associate
-- Data Cloud Consultant, Sales Cloud Consultant
-- Administrator, Advanced Administrator
+- Platform Developer I
+- Platform App Builder
+- AI Specialist
+- AI Associate
+- Data Cloud Consultant
+- Sales Cloud Consultant
+- Administrator
+- Advanced Administrator
 
-**AWS**
 
-- Certified Cloud Practitioner
-
-## Say hello
-
-The quickest ways to reach me are [LinkedIn](https://www.linkedin.com/in/gagangiri/) and [email](mailto:gagangiri007@gmail.com).
